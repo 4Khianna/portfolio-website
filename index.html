@@ -3,16 +3,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Khiana Orin Q. Gozum Portfolio</title>
+    <title>Khiana Orin Q. Gozum | Portfolio</title>
 
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
 <header>
-
     <nav>
-        <h2>Khiana Orin Q. Gozum</h2>
+        <h2 class="logo">Khiana</h2>
 
         <ul>
             <li><a href="#home">Home</a></li>
@@ -21,72 +20,145 @@
             <li><a href="#projects">Projects</a></li>
             <li><a href="#contact">Contact</a></li>
         </ul>
-
     </nav>
-
 </header>
 
-<section id="home">
+<section id="home" class="hero">
 
-    <h1>BSIT Graduate</h1>
+    <div class="hero-container">
 
-    <p>
-        Aspiring Full Stack Developer passionate
-        about web development and technology.
-    </p>
+        <div class="hero-image">
+
+            <img src="images/profile.jpg" alt="Profile Photo">
+
+        </div>
+
+        <div class="hero-content">
+
+            <h1>Khiana Orin Q. Gozum</h1>
+
+            <h3>BSIT Graduate | Aspiring Full Stack Developer</h3>
+
+            <p>
+                Passionate about web development,
+                UI/UX design, and creating innovative
+                software solutions.
+            </p>
+
+            <a href="#projects" class="btn">
+                View Projects
+            </a>
+            
+            <a href="assets/resume.pdf"
+               class="btn"
+               download>
+
+               Download Resume
+            </a>
+
+        </div>
+
+    </div>
 
 </section>
 
-<section id="about">
+    <div class="hero-content">
+
+        <h1>Khiana Orin Q. Gozum</h1>
+
+        <h3>BSIT Graduate | Aspiring Full Stack Developer</h3>
+
+        <p>
+            Passionate about web development,
+            UI/UX design, and building modern applications.
+        </p>
+
+        <a href="#projects" class="btn">
+            View Projects
+        </a>
+
+    </div>
+
+</section>
+
+<section id="about" class="hidden">
 
     <h2>About Me</h2>
 
     <p>
-        I am a BSIT graduate interested in
-        software development, web technologies,
-        and AI applications.
+        I am a BSIT graduate with experience in
+        web development, software development,
+        and UI/UX design through academic projects
+        and internship experiences.
     </p>
 
 </section>
 
-<section id="skills">
+<section id="skills" class="hidden">
 
     <h2>Skills</h2>
 
-    <ul>
-        <li>HTML</li>
-        <li>CSS</li>
-        <li>JavaScript</li>
-        <li>Node.js</li>
-        <li>MySQL</li>
-        <li>Git</li>
-    </ul>
+    <div class="skills-grid">
+
+        <div class="card">HTML</div>
+        <div class="card">CSS</div>
+        <div class="card">JavaScript</div>
+        <div class="card">Node.js</div>
+        <div class="card">MySQL</div>
+        <div class="card">Git</div>
+
+    </div>
 
 </section>
 
-<section id="projects">
+<section id="projects" class="hidden">
 
     <h2>Projects</h2>
 
-    <div>
-        <h3>To-Do List App</h3>
-        <p>Task management application.</p>
-    </div>
+    <div class="project-grid">
 
-    <div>
-        <h3>Grade Calculator</h3>
-        <p>Philippine grading calculator.</p>
+        <div class="project-card">
+            <h3>To-Do List App</h3>
+            <p>Task management application.</p>
+        </div>
+
+        <div class="project-card">
+            <h3>Grade Calculator</h3>
+            <p>Philippine grading calculator.</p>
+        </div>
+
+        <div class="project-card">
+            <h3>Expense Tracker</h3>
+            <p>Track income and expenses.</p>
+        </div>
+
     </div>
 
 </section>
 
-<section id="contact">
+<section id="contact" class="hidden">
 
     <h2>Contact</h2>
 
     <p>Email: your@email.com</p>
 
+    <p>
+        GitHub:
+        <a href="https://github.com/yourusername">
+            github.com/yourusername
+        </a>
+    </p>
+
+    <p>
+        LinkedIn:
+        <a href="#">
+            linkedin.com/in/yourprofile
+        </a>
+    </p>
+
 </section>
+
+<script src="js/script.js"></script>
 
 </body>
 </html>
