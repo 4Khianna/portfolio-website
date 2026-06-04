@@ -1,0 +1,8 @@
+{
+    "vscode-pets.theme": "castle",
+    "vscode-pets.petSize": "large",
+    "vscode-pets.disableEffects": true,
+    "vscode-pets.petType": "deno",
+    "vscode-pets.position": "explorer",
+    "vscode-pets.throwBallWithMouse": true
+}

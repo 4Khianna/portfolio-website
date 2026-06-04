@@ -1,164 +1,142 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Khianna Gozum | Portfolio</title>
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Khianna Gozum</title>
 
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/starfield.css">
+    <link rel="stylesheet" href="css/glassmorphism.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
 </head>
+
 <body>
 
-<header>
+    <canvas id="starfield"></canvas>
+
     <nav>
-        <h2 class="logo">Khianna</h2>
+
+        <div class="logo">
+            BURNT_CODE_SERIES
+        </div>
 
         <ul>
+
             <li><a href="#home">Home</a></li>
+
             <li><a href="#about">About</a></li>
-            <li><a href="#skills">Skills</a></li>
+
             <li><a href="#projects">Projects</a></li>
+
             <li><a href="#contact">Contact</a></li>
+
         </ul>
+
     </nav>
-</header>
 
-<section id="home" class="hero">
+    <main>
 
-    <div class="hero-container">
+        <section id="home" class="reveal">
 
-        <div class="hero-image">
+            <div class="hero">
 
-            <img src="images/profile.JPG" alt="Profile Photo">
+                <img src="assets/images/profile.jpg"
+                     alt="Profile Photo">
 
-        </div>
+                <h1>
+                    Khianna Gozum
+                </h1>
 
-        <div class="hero-content">
+                <p>
 
-            <h1>Khianna Gozum</h1>
+                    BSIT Graduate
 
-            <h3>BSIT Graduate | Aspiring Full Stack Developer</h3>
+                    <br><br>
 
-            <p>
-                Passionate about web development,
-                UI/UX design, and creating innovative
-                software solutions.
-            </p>
+                    Building modern web applications,
+                    intelligent systems, and digital experiences.
 
-            <a href="#projects" class="btn">
-                View Projects
-            </a>
-            
-            <a href="assets/resume.pdf"
-               class="btn"
-               download>
+                </p>
 
-               Download Resume
-            </a>
+                <div class="buttons">
 
-        </div>
+                    <a href="#projects">
+                        Projects
+                    </a>
 
-    </div>
+                    <a href="assets/documents/resume.pdf"
+                       download>
+                        Resume
+                    </a>
 
-</section>
+                </div>
 
-    <div class="hero-content">
+            </div>
 
-        <h1>Khianna Gozum</h1>
+        </section>
 
-        <h3>BSIT Graduate | Aspiring Full Stack Developer</h3>
+        <section id="about" class="reveal">
 
-        <p>
-            Passionate about web development,
-            UI/UX design, and building modern applications.
-        </p>
+            <div class="glass-card">
 
-        <a href="#projects" class="btn">
-            View Projects
-        </a>
+                <h2>About Me</h2>
 
-    </div>
+                <p>
 
-</section>
+                    Aspiring Full Stack Developer
+                    passionate about software engineering,
+                    AI-powered solutions, and modern web development.
 
-<section id="about" class="hidden">
+                </p>
 
-    <h2>About Me</h2>
+            </div>
 
-    <p>
-        I am a BSIT graduate with experience in
-        web development, software development,
-        and UI/UX design through academic projects
-        and internship experiences.
-    </p>
+        </section>
 
-</section>
+        <section id="projects" class="reveal">
 
-<section id="skills" class="hidden">
+            <div class="glass-card">
 
-    <h2>Skills</h2>
+                <h2>Projects</h2>
 
-    <div class="skills-grid">
+                <div class="project-grid">
 
-        <div class="card">HTML</div>
-        <div class="card">CSS</div>
-        <div class="card">JavaScript</div>
-        <div class="card">Node.js</div>
-        <div class="card">MySQL</div>
-        <div class="card">Git</div>
+                    <div class="project-card">
+                        <h3>To-Do List App</h3>
+                        <p>Task manager with local storage.</p>
+                    </div>
 
-    </div>
+                    <div class="project-card">
+                        <h3>Grade Calculator</h3>
+                        <p>Philippine grading system tool.</p>
+                    </div>
 
-</section>
+                    <div class="project-card">
+                        <h3>Expense Tracker</h3>
+                        <p>Track income and expenses.</p>
+                    </div>
 
-<section id="projects" class="hidden">
+                </div>
 
-    <h2>Projects</h2>
+            </div>
 
-    <div class="project-grid">
+        </section>
 
-        <div class="project-card">
-            <h3>To-Do List App</h3>
-            <p>Task management application.</p>
-        </div>
+    </main>
 
-        <div class="project-card">
-            <h3>Grade Calculator</h3>
-            <p>Philippine grading calculator.</p>
-        </div>
+    <div class="cursor-glow"></div>
 
-        <div class="project-card">
-            <h3>Expense Tracker</h3>
-            <p>Track income and expenses.</p>
-        </div>
-
-    </div>
-
-</section>
-
-<section id="contact" class="hidden">
-
-    <h2>Contact</h2>
-
-    <p>Email: your@email.com</p>
-
-    <p>
-        GitHub:
-        <a href="https://github.com/yourusername">
-            github.com/yourusername
-        </a>
-    </p>
-
-    <p>
-        LinkedIn:
-        <a href="#">
-            linkedin.com/in/yourprofile
-        </a>
-    </p>
-
-</section>
-
-<script src="js/script.js"></script>
+    <script type="module" src="js/main.js"></script>
+    <script src="js/starfield.js"></script>
 
 </body>
+
 </html>
