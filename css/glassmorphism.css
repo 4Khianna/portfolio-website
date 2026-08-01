@@ -108,60 +108,6 @@ nav a:hover{
 
 }
 
-.hero{
-
-    text-align:center;
-}
-
-.hero img{
-
-    width:180px;
-    height:180px;
-
-    border-radius:50%;
-
-    object-fit:cover;
-
-    border:
-    1px solid rgba(
-        255,
-        255,
-        255,
-        0.15
-    );
-
-    box-shadow:
-    0 0 30px rgba(
-        255,
-        255,
-        255,
-        0.05
-    );
-}
-
-.buttons{
-
-    margin-top:30px;
-}
-
-.buttons a{
-
-    display:inline-block;
-
-    margin:10px;
-
-    padding:12px 25px;
-
-    border-radius:999px;
-
-    color:white;
-
-    text-decoration:none;
-
-    border:
-    1px solid rgba(255,255,255,.1);
-}
-
 .project-card{
     transition: transform 0.3s ease;
     transform-style: preserve-3d;

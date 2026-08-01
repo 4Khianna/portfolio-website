@@ -1,3 +1,6 @@
+/* ==========================================
+   SECTION REVEAL
+========================================== */
 .reveal{
     opacity:0;
     transform: translateY(60px);
@@ -9,6 +12,9 @@
     transform: translateY(0);
 }
 
+/* ==========================================
+   CURSOR GLOW
+========================================== */
 .cursor-glow{
     position:fixed;
     width:300px;
@@ -24,3 +30,138 @@
     transform:translate(-50%, -50%);
     z-index:0;
 }
+
+/* ==========================================
+   FLOATING PROFILE
+========================================== */
+
+@keyframes floating{
+
+    0%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-10px);
+
+    }
+
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* ==========================================
+   HERO ENTRANCE
+========================================== */
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(35px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* ==========================================
+   ORBIT ROTATION
+========================================== */
+
+@keyframes rotateRing{
+
+    from{
+
+        transform:rotate(0deg);
+
+    }
+
+    to{
+
+        transform:rotate(360deg);
+
+    }
+
+}
+
+/* ==========================================
+   PROFILE GLOW
+========================================== */
+
+@keyframes glowPulse{
+
+    0%{
+
+        opacity:.5;
+
+        transform:scale(1);
+
+    }
+
+    50%{
+
+        opacity:1;
+
+        transform:scale(1.08);
+
+    }
+
+    100%{
+
+        opacity:.5;
+
+        transform:scale(1);
+
+    }
+
+}
+
+/* ==========================================
+   SCROLL INDICATOR
+========================================== */
+
+@keyframes scrollWheel{
+
+    0%{
+
+        transform:translateY(0);
+
+        opacity:1;
+
+    }
+
+    50%{
+
+        transform:translateY(10px);
+
+        opacity:.3;
+
+    }
+
+    100%{
+
+        transform:translateY(0);
+
+        opacity:1;
+
+    }
+
+}
+

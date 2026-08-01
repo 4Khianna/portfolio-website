@@ -13,6 +13,7 @@
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/starfield.css">
     <link rel="stylesheet" href="css/glassmorphism.css">
+    <link rel="stylesheet" href="css/hero.css">
     <link rel="stylesheet" href="css/animations.css">
     <link rel="stylesheet" href="css/responsive.css">
 
@@ -44,44 +45,92 @@
 
     <main>
 
-        <section id="home" class="reveal">
+<section id="home" class="reveal">
 
-            <div class="hero">
+    <div class="hero">
 
-                <img src="assets/images/profile.JPG"
-                     alt="Profile Photo">
+        <!-- Profile -->
+        <div class="profile-wrapper">
 
-                <h1>
-                    Khianna Gozum
-                </h1>
+            <div class="profile-glow"></div>
+            
+            <div class="orbit-ring"></div>
 
-                <p>
+            <img src="assets/images/profile.JPG"
+                 alt="Profile Photo"
+                 class="hero-image">
 
-                    BSIT Graduate
+        </div>
 
-                    <br><br>
+        <!-- Name -->
+        <h1 class="hero-name">
+            Khianna Gozum
+        </h1>
 
-                    Building modern web applications,
-                    intelligent systems, and digital experiences.
+        <!-- Professional Title -->
+        <h2 class="hero-role">
+            Full-Stack Developer
+        </h2>
 
-                </p>
+        <!-- Skills -->
+        <div class="hero-tags">
 
-                <div class="buttons">
+            <span>Frontend</span>
 
-                    <a href="#projects">
-                        Projects
-                    </a>
+            <span>Backend</span>
 
-                    <a href="assets/documents/resume.pdf"
-                       download>
-                        Resume
-                    </a>
+            <span>Web Development</span>
 
-                </div>
+            <span>UI/UX</span>
+
+            <span>Business Analysis</span>
+
+        </div>
+
+        <!-- Description -->
+        <p class="hero-description">
+
+            Building modern web applications,
+            interactive user experiences,
+            and intelligent software solutions.
+
+        </p>
+
+        <!-- Buttons -->
+        <div class="hero-buttons">
+
+            <a href="#projects" class="btn-primary">
+
+                View Projects
+
+            </a>
+
+            <a href="assets/documents/resume.pdf"
+               download
+               class="btn-secondary">
+
+                Download CV
+
+            </a>
+
+        </div>
+
+        <!-- Scroll Indicator -->
+        <div class="scroll-indicator">
+
+            <div class="mouse">
+
+                <div class="wheel"></div>
 
             </div>
 
-        </section>
+            <span>Scroll to Explore</span>
+
+        </div>
+
+    </div>
+
+</section>
 
         <section id="about" class="reveal">
 
