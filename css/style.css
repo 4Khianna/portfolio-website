@@ -24,22 +24,26 @@ body{
 
 main{
 
-    width:90%;
+    width:98%;
 
-    max-width:1200px;
+    max-width:1600px;
 
     margin:auto;
 }
 
-section{
+section {
 
-    min-height:100vh;
+    min-height: 100vh;
 
-    display:flex;
+    display: flex;
 
-    align-items:center;
+    flex-direction: column;
 
-    justify-content:center;
+    align-items: center;
+
+    justify-content: center;
+
+    box-sizing: border-box;
 }
 
 h1{

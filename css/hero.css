@@ -2,27 +2,37 @@
    HERO SECTION
 ========================================= */
 
-.hero{
+#home {
+    position: relative;
+}
 
-    min-height:100vh;
+.hero {
 
-    display:flex;
+    min-height: 100vh;
 
-    flex-direction:column;
+    display: flex;
 
-    justify-content:center;
+    flex-direction: column;
 
-    align-items:center;
+    justify-content: center;
 
-    text-align:center;
+    align-items: center;
 
-    gap:22px;
+    text-align: center;
 
-    padding-top:80px;
+    gap: 22px;
 
-    max-width:900px;
-    margin:auto;
+    /*
+       Reserve space for the navbar
+       and scroll indicator
+    */
+    padding: 110px 20px 120px;
 
+    max-width: 1450px;
+
+    margin: 0 auto;
+
+    box-sizing: border-box;
 }
 
 .profile-wrapper{
@@ -42,28 +52,27 @@
 
 }
 
-.hero-image{
+.hero-image {
 
-    width:220px;
+    width: 220px;
 
-    height:220px;
+    height: 220px;
 
-    object-fit:cover;
+    object-fit: cover;
 
-    border-radius:50%;
+    border-radius: 50%;
 
-    position:relative;
+    position: relative;
 
-    z-index:3;
+    z-index: 3;
 
-    border:2px solid rgba(255,255,255,.08);
+    border: 2px solid rgba(255,255,255,.08);
 
     box-shadow:
-
         0 20px 60px rgba(0,0,0,.45);
-    
+
     animation:
-        floating 8s ease-in-out infinite,
+        floating 8s ease-in-out infinite;
 
 }
 
@@ -108,12 +117,9 @@
 .hero-tags{
 
     display:flex;
-
-    flex-wrap:wrap;
-
     justify-content:center;
-
-    gap:12px;
+    align-items:center;
+    flex-wrap:wrap;
 
     max-width:850px;
     
@@ -128,6 +134,9 @@
 
 .hero-tags span{
 
+    display: inline-flex;
+    align-items: center;
+
     transition:
 
         transform .3s,
@@ -135,6 +144,14 @@
         background .3s,
 
         border-color .3s;
+
+}
+
+.hero-tags span:not(:last-child)::after {
+
+    content: "|";
+    margin: 0 12px;
+    opacity: 0.5;
 
 }
 
@@ -232,26 +249,28 @@
 
 }
 
-.scroll-indicator{
+.scroll-indicator {
 
-    display:flex;
+    display: flex;
 
-    flex-direction:column;
+    flex-direction: column;
 
-    align-items:center;
+    align-items: center;
 
-    gap:12px;
+    justify-content: center;
 
-    margin-top:60px;
+    gap: 12px;
 
-    color:rgba(255,255,255,.5);
+    margin: 28px auto 0;
 
-    opacity:0;
+    color: rgba(255,255,255,.5);
+
+    opacity: 0;
 
     animation:
         fadeUp .8s ease forwards;
 
-    animation-delay:1.2s;
+    animation-delay: 1.2s;
 
 }
 

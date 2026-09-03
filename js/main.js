@@ -1,9 +1,14 @@
 import Lenis from 'https://cdn.jsdelivr.net/npm/lenis@1.3.23/dist/lenis.mjs';
 
+window.history.scrollRestoration = 'manual';
+window.scrollTo({ top: 0, left: 0, behavior: 'auto' });
+
 const lenis = new Lenis({
     duration: 1.2,
     smooth: true
 });
+
+lenis.scrollTo(0, { immediate: true });
 
 const reveals = document.querySelectorAll(".reveal");
 
@@ -16,13 +21,6 @@ const observer = new IntersectionObserver(entries => {
 });
 
 reveals.forEach(el => observer.observe(el));
-
-const glow = document.querySelector(".cursor-glow");
-
-window.addEventListener("mousemove", (e) => {
-    glow.style.left = e.clientX + "px";
-    glow.style.top = e.clientY + "px";
-});
 
 function raf(time) {
     lenis.raf(time);

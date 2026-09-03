@@ -1,0 +1,94 @@
+/* ========================================
+   PROJECT CARDS
+======================================== */
+
+.project-card {
+
+    position: relative;
+
+    transform-style: preserve-3d;
+
+    transform-origin: center center;
+
+    will-change: transform;
+
+    transition:
+        box-shadow 0.3s ease;
+
+    cursor: pointer;
+
+    overflow: hidden;
+}
+
+/* Hover appearance */
+
+.project-card:hover {
+
+    border-color:
+        rgba(255,255,255,0.20);
+
+    box-shadow:
+        0 25px 50px rgba(0,0,0,0.5);
+
+}
+
+/* Title */
+
+.project-card h3 {
+
+    position: relative;
+
+    transform: translateZ(40px);
+
+}
+
+/* Description */
+
+.project-card p {
+
+    position: relative;
+
+    transform: translateZ(25px);
+
+}
+
+/* Mouse light */
+
+.project-card::before {
+
+    content: "";
+
+    position: absolute;
+
+    width: 220px;
+
+    height: 220px;
+
+    left: var(--mouse-x, 50%);
+
+    top: var(--mouse-y, 50%);
+
+    transform: translate(-50%, -50%);
+
+    border-radius: 50%;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(255,255,255,0.15),
+            transparent 70%
+        );
+
+    opacity: 0;
+
+    pointer-events: none;
+
+    transition: opacity 0.2s ease;
+
+}
+
+.project-card:hover::before {
+
+    opacity: 1;
+
+}

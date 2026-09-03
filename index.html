@@ -14,6 +14,7 @@
     <link rel="stylesheet" href="css/starfield.css">
     <link rel="stylesheet" href="css/glassmorphism.css">
     <link rel="stylesheet" href="css/hero.css">
+    <link rel="stylesheet" href="css/about.css">
     <link rel="stylesheet" href="css/animations.css">
     <link rel="stylesheet" href="css/responsive.css">
 
@@ -23,23 +24,35 @@
 
     <canvas id="starfield"></canvas>
 
-    <nav>
+    <nav class="navbar" id="navbar">
 
-        <div class="logo">
-            BURNT_CODE_SERIES
+        <div class="nav-animation" id="navAnimation" aria-hidden="true">
+            <img src="assets/images/3.png" class="nav-panel nav-left" alt="">
+            <img src="assets/images/4.png" class="nav-panel nav-right" alt="">
         </div>
 
-        <ul>
+        <div class="nav-inner">
 
-            <li><a href="#home">Home</a></li>
+            <div class="logo">
+                <img src="assets/images/logo_BC.png" alt="">
+                <span>KHIANNA GOZUM</span>
+            </div>
 
-            <li><a href="#about">About</a></li>
+            <ul>
 
-            <li><a href="#projects">Projects</a></li>
+                <li><a href="#home">Home</a></li>
 
-            <li><a href="#contact">Contact</a></li>
+                <li><a href="#about">About</a></li>
 
-        </ul>
+                <li><a href="#skills">Skills</a></li>
+
+                <li><a href="#projects">Projects</a></li>
+
+                <li><a href="#contact">Contact</a></li>
+
+            </ul>
+
+        </div>
 
     </nav>
 
@@ -69,15 +82,13 @@
 
         <!-- Professional Title -->
         <h2 class="hero-role">
-            Full-Stack Developer
+            Front-end Developer
         </h2>
 
         <!-- Skills -->
         <div class="hero-tags">
 
             <span>Frontend</span>
-
-            <span>Backend</span>
 
             <span>Web Development</span>
 
@@ -115,7 +126,6 @@
 
         </div>
 
-        <!-- Scroll Indicator -->
         <div class="scroll-indicator">
 
             <div class="mouse">
@@ -134,21 +144,130 @@
 
         <section id="about" class="reveal">
 
-            <div class="glass-card">
+    <div class="about-section">
 
-                <h2>About Me</h2>
+        <div class="section-heading">
 
-                <p>
+            <span>GET TO KNOW MORE</span>
 
-                    Aspiring Full Stack Developer
-                    passionate about software engineering,
-                    AI-powered solutions, and modern web development.
+            <h2>About Me</h2>
 
-                </p>
+        </div>
+
+
+        <div class="about-content">
+
+
+            <!-- Profile -->
+
+            <div class="about-profile">
+
+                <div class="about-image-wrapper">
+
+                    <img
+                        src="assets/images/about-pic.JPG"
+                        alt="Khianna Gozum"
+                    >
+
+                </div>
 
             </div>
 
-        </section>
+
+            <!-- Information -->
+
+            <div class="about-info">
+
+
+                <div class="about-cards">
+
+
+                    <div class="about-card">
+
+                        <div class="about-icon">
+                            ◉
+                        </div>
+
+                        <h3>Education</h3>
+
+                        <p>
+                            Bachelor of Science in
+                            Information Technology
+                        </p>
+
+                        <span>
+                            Saint Louis University
+                        </span>
+
+                    </div>
+
+
+                    <div class="about-card">
+
+                        <div class="about-icon">
+                            ◇
+                        </div>
+
+                        <h3>Career Focus</h3>
+
+                        <p>
+                            Full Stack Development,
+                            Web Development,
+                            UI/UX and Software Testing
+                        </p>
+
+                    </div>
+
+
+                </div>
+
+
+                <p class="about-description">
+
+                    I'm a recent Bachelor of Science in
+                    Information Technology graduate with
+                    a strong interest in building modern
+                    web applications and interactive
+                    digital experiences.
+
+                    <br><br>
+
+                    I enjoy working across both frontend
+                    and backend development while exploring
+                    UI/UX design, databases, and intelligent
+                    software solutions.
+
+                    <br><br>
+
+                    I'm currently looking for an
+                    entry-level opportunity where I can
+                    continue developing my technical skills,
+                    contribute to meaningful projects, and
+                    grow as a software professional.
+
+                </p>
+
+
+            </div>
+
+        </div>
+
+        <div class="scroll-indicator">
+
+            <div class="mouse">
+
+                <div class="wheel"></div>
+
+            </div>
+
+            <span>Scroll to Explore</span>
+
+        </div>
+
+    </div>
+
+
+</section>
 
         <section id="projects" class="reveal">
 
@@ -177,14 +296,54 @@
 
             </div>
 
+            <div class="scroll-indicator">
+
+                <div class="mouse">
+
+                    <div class="wheel"></div>
+
+                </div>
+
+                <span>Scroll to Explore</span>
+
+            </div>
+
+        </section>
+
+        <section id="contact" class="reveal">
+
+            <div class="glass-card">
+
+                <div class="section-heading">
+
+                    <span>LET'S CONNECT</span>
+
+                    <h2>Contact Me</h2>
+
+                </div>
+
+                <p style="text-align:center; max-width:650px; margin:0 auto 30px; color:rgba(255,255,255,0.7);">
+                    I’m open to opportunities, collaborations, and creative projects.
+                    Let’s build something meaningful together.
+                </p>
+
+                <div style="display:flex; justify-content:center; gap:18px; flex-wrap:wrap;">
+
+                    <a href="mailto:khianna.gozum@gmail.com" class="btn-primary">Email Me</a>
+
+                    <a href="https://www.linkedin.com" target="_blank" rel="noreferrer" class="btn-secondary">LinkedIn</a>
+
+                </div>
+
+            </div>
+
         </section>
 
     </main>
 
-    <div class="cursor-glow"></div>
-
     <script type="module" src="js/main.js"></script>
     <script src="js/starfield.js"></script>
+    <script src="js/navbar.js"></script>
 
 </body>
 

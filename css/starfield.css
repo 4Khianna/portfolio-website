@@ -1,12 +1,11 @@
-#starfield{
+#starfield {
+    position: fixed;
+    inset: 0;
 
-    position:fixed;
+    width: 100%;
+    height: 100%;
 
-    top:0;
-    left:0;
+    pointer-events: none;
 
-    width:100%;
-    height:100%;
-
-    z-index:-10;
+    z-index: -1;
 }

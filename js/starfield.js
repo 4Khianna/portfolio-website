@@ -140,6 +140,8 @@ colors.length
 
 const stars = [];
 
+const nebulas = [];
+
 function createLayer(count, layer){
 
     for(let i=0;i<count;i++){
@@ -157,6 +159,136 @@ createLayer(350,1);
 createLayer(220,2);
 
 createLayer(120,3);
+
+function createNebulas(){
+
+    for(let i = 0; i < 4; i++){
+
+        nebulas.push({
+
+            x:
+                Math.random() * canvas.width,
+
+            y:
+                Math.random() * canvas.height,
+
+            radius:
+                250 + Math.random() * 250,
+
+            vx:
+                (Math.random() - 0.5) * 0.05,
+
+            vy:
+                (Math.random() - 0.5) * 0.05,
+
+            opacity:
+                0.05 + Math.random() * 0.04,
+
+            color:
+                Math.random() > 0.5
+                ? "110,140,190"
+                : "140,120,180"
+
+        });
+
+    }
+
+}
+
+createNebulas();
+
+function updateNebulas(){
+
+    nebulas.forEach(nebula => {
+
+        nebula.x += nebula.vx;
+
+        nebula.y += nebula.vy;
+
+        if(nebula.x < -nebula.radius){
+
+            nebula.x =
+                canvas.width + nebula.radius;
+
+        }
+
+        if(nebula.x >
+            canvas.width + nebula.radius){
+
+            nebula.x =
+                -nebula.radius;
+
+        }
+
+        if(nebula.y < -nebula.radius){
+
+            nebula.y =
+                canvas.height + nebula.radius;
+
+        }
+
+        if(nebula.y >
+            canvas.height + nebula.radius){
+
+            nebula.y =
+                -nebula.radius;
+
+        }
+
+    });
+
+}
+
+function drawNebulas(){
+
+    ctx.save();
+
+    ctx.globalCompositeOperation = "screen";
+
+    nebulas.forEach(nebula => {
+
+        const gradient =
+            ctx.createRadialGradient(
+
+                nebula.x,
+                nebula.y,
+                0,
+
+                nebula.x,
+                nebula.y,
+                nebula.radius
+
+            );
+
+        gradient.addColorStop(
+            0,
+            `rgba(${nebula.color},${nebula.opacity})`
+        );
+
+        gradient.addColorStop(
+            1,
+            "rgba(0,0,0,0)"
+        );
+
+        ctx.fillStyle = gradient;
+
+        ctx.beginPath();
+
+        ctx.arc(
+            nebula.x,
+            nebula.y,
+            nebula.radius,
+            0,
+            Math.PI * 2
+        );
+
+        ctx.fill();
+
+    });
+
+    ctx.restore();
+
+}
 
 function drawStars(){
 
